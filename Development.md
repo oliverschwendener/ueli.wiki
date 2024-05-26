@@ -1,6 +1,6 @@
 # Requirements
 
--   Node.js v22: https://nodejs.org/en
+-   Node.js v20: https://nodejs.org/en
 -   PNPM v9: https://pnpm.io/
 -   Optional: if you're using Visual Studio Code we recomment to install the recommended extensions.
 
