@@ -54,5 +54,5 @@ If you're using Visual Studio Code, you can start the debugger for the main proc
 
 -   Package
     ```
-    $ npm runpackage
+    $ npm run package
     ```
