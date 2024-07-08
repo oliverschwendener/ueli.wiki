@@ -1,7 +1,6 @@
 # Requirements
 
 -   Node.js v20: https://nodejs.org/en
--   PNPM v9: https://pnpm.io/
 -   Optional: if you're using Visual Studio Code we recomment to install the recommended extensions.
 
 # Setup
@@ -9,7 +8,7 @@
 -   Install dependencies
 
     ```
-    $ pnpm install
+    $ npm install
     ```
 
 # Running the app
@@ -17,7 +16,7 @@
 -   Run app in dev mode
 
     ```
-    $ pnpm dev
+    $ npm run dev
     ```
 
 # Debugging
@@ -30,19 +29,19 @@ If you're using Visual Studio Code, you can start the debugger for the main proc
 -   Lint files
 
     ```
-    $ pnpm lint
+    $ npm run lint
     ```
 
 -   Perform typecheck
 
     ```
-    $ pnpm typecheck
+    $ npm run typecheck
     ```
 
 -   Run tests
 
     ```
-    $ pnpm test
+    $ npm run test
     ```
 
 # Build and package the app
@@ -50,10 +49,10 @@ If you're using Visual Studio Code, you can start the debugger for the main proc
 -   Build
 
     ```
-    $ pnpm build
+    $ npm run build
     ```
 
 -   Package
     ```
-    $ pnpm package
+    $ npm runpackage
     ```
