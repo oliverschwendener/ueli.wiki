@@ -25,6 +25,17 @@ If you're using Visual Studio Code, you can start the debugger for the main proc
 ![vscode-debugging](https://github.com/oliverschwendener/ueli/assets/15727229/b2a6cbc3-ed70-4878-bbc1-4c840b8dd3ea)
 
 # Quality checks
+-   Check formatting
+
+    ```
+    $ npm run prettier:check
+    ```
+
+-   Format the code
+
+    ```
+    $ npm run prettier:write
+    ```
 
 -   Lint files
 
