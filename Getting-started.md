@@ -1,1 +1,14 @@
-⚠️ This page is underconstruction
+# Installation
+
+## Windows
+
+- Recommended: Get the app from the [Microsoft Store](https://www.microsoft.com/store/productId/9PK44N42B2G7?ocid=pdpshare).
+- Optionally, you can also manually download and install the app from [here](https://github.com/oliverschwendener/ueli/releases/latest), but note that, due to cost reasons, these binaries are not signed.
+
+## macOS
+
+- Download and install the app from [here](https://github.com/oliverschwendener/ueli/releases/latest). Note that, due to cost reasons, these binaries are neither signed nor notarized.
+
+## Linux
+
+- Download and install the app from [here](https://github.com/oliverschwendener/ueli/releases/latest).
