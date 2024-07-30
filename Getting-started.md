@@ -12,3 +12,14 @@
 ## Linux
 
 - Download and install the app from [here](https://github.com/oliverschwendener/ueli/releases/latest).
+
+
+# First steps
+
+- When you launch the app for the first time the main window will show up and you can start typing for what you're looking for.
+- Use the hotkey "Alt+Space" to hide/show Ueli.
+- Use the arrow keys to select items from the search result list.
+- Press "Enter" to launch the selected item.
+- Press "Cmd+K" (macOS) or "Ctrl+K" (Windows, Linux) to open the additional actions of the selected search result item and use the arrow keys to navigate up and down in the menu. Press "Enter" to invoke the selected action. Press "Escape" to close the additonal action menu.
+- Press "Cmd+," (macOS) or "Ctrl+," (Windows, Linux) or click on the "Settings" button to open the settings. Here you can configure Ueli to your liking.
+- To browse the extensions click on "Extensions" in the left navigation. Toggle the switch to enable/disable an extension. As soon as an extension is enabled an additional item will appear in the left navigation where you will find the settings for that specific extension. You'll find more info about the extensions [here](https://github.com/oliverschwendener/ueli/wiki/Extensions).
