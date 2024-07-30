@@ -4,7 +4,7 @@
 
 # Application Search
 
-# Base64Conversion
+# Base64 Conversion
 
 # Browser Bookmarks
 
