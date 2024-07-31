@@ -8,7 +8,7 @@
 - [DeepL Translator](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/DeeplTranslator/README.md)
 - File Search: TBD
 - [System Commands](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/SystemCommands/README.md)
-- System Settings: TBD
+- [System Settings](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/SystemSettings/README.md)
 - [Terminal Launcher](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/TerminalLauncher/README.md)
 - [Ueli Commands](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/UeliCommands/README.md)
 - Web Search: TBD
