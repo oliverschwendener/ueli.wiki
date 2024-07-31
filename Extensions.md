@@ -3,7 +3,7 @@
 - Base64 Conversion: TBD
 - [Browser Bookmarks](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/BrowserBookmarks/README.md)
 - [Calculator](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/Calculator/README.md)
-- Color Converter: TBD
+- [Color Converter](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/ColorConverter/README.md)
 - Currency Conversion: TBD
 - DeepL Translator: TBD
 - File Search: TBD
