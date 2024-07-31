@@ -5,7 +5,7 @@
 - [Calculator](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/Calculator/README.md)
 - [Color Converter](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/ColorConverter/README.md)
 - [Currency Conversion](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/CurrencyConversion/README.md)
-- DeepL Translator: TBD
+- [DeepL Translator](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/DeeplTranslator/README.md)
 - File Search: TBD
 - System Commands: TBD
 - Terminal Launcher: TBD
