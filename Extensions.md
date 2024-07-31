@@ -9,7 +9,7 @@
 - File Search: TBD
 - [System Commands](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/SystemCommands/README.md)
 - [Terminal Launcher](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/TerminalLauncher/README.md)
-- Ueli Commands: TBD
+- [Ueli Commands](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/UeliCommands/README.md)
 - Web Search: TBD
 - Windows Control Panel: TBD
 - Workflow: TBD
