@@ -4,7 +4,7 @@
 - [Browser Bookmarks](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/BrowserBookmarks/README.md)
 - [Calculator](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/Calculator/README.md)
 - [Color Converter](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/ColorConverter/README.md)
-- Currency Conversion: TBD
+- [Currency Conversion](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/CurrencyConversion/README.md)
 - DeepL Translator: TBD
 - File Search: TBD
 - System Commands: TBD
