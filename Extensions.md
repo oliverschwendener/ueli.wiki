@@ -1,6 +1,6 @@
 ⚠️ Under construction...
 
-- Appearance Switcher: TBD
+- [Appearance Switcher](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/AppearanceSwitcher/README.md)
 - [Application Search](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/ApplicationSearch/README.md)
 - Base64 Conversion: TBD
 - Browser Bookmarks: TBD
