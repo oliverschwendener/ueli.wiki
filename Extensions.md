@@ -1,6 +1,6 @@
 - [Appearance Switcher](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/AppearanceSwitcher/README.md)
 - [Application Search](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/ApplicationSearch/README.md)
-- Base64 Conversion: TBD
+- [Base64 Conversion](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/Base64Conversion/README.md)
 - [Browser Bookmarks](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/BrowserBookmarks/README.md)
 - [Calculator](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/Calculator/README.md)
 - [Color Converter](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/ColorConverter/README.md)
