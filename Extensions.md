@@ -1,7 +1,7 @@
 - [Appearance Switcher](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/AppearanceSwitcher/README.md)
 - [Application Search](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/ApplicationSearch/README.md)
 - Base64 Conversion: TBD
-- Browser Bookmarks: TBD
+- [Browser Bookmarks](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/BrowserBookmarks/README.md)
 - Calculator: TBD
 - Color Converter: TBD
 - Currency Conversion: TBD
