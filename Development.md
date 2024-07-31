@@ -1,7 +1,7 @@
 # Requirements
 
 -   Node.js v20: https://nodejs.org/en
--   Optional: if you're using Visual Studio Code we recomment to install the recommended extensions.
+-   Optional: if you're using Visual Studio Code we recommend installing the recommended extensions
 
 # Setup
 
