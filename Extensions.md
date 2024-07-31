@@ -2,7 +2,7 @@
 - [Application Search](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/ApplicationSearch/README.md)
 - Base64 Conversion: TBD
 - [Browser Bookmarks](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/BrowserBookmarks/README.md)
-- Calculator: TBD
+- [Calculator](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/Calculator/README.md)
 - Color Converter: TBD
 - Currency Conversion: TBD
 - DeepL Translator: TBD
