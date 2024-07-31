@@ -7,7 +7,7 @@
 - [Currency Conversion](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/CurrencyConversion/README.md)
 - [DeepL Translator](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/DeeplTranslator/README.md)
 - File Search: TBD
-- System Commands: TBD
+- [System Commands](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/SystemCommands/README.md)
 - Terminal Launcher: TBD
 - Ueli Commands: TBD
 - Web Search: TBD
