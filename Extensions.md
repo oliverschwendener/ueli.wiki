@@ -7,6 +7,7 @@
 - [Currency Conversion](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/CurrencyConversion/README.md)
 - [DeepL Translator](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/DeeplTranslator/README.md)
 - [File Search](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/FileSearch/README.md)
+- [JetBrains Toolbox](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/JetBrainsToolbox/README.md)
 - [System Commands](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/SystemCommands/README.md)
 - [System Settings](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/SystemSettings/README.md)
 - [Terminal Launcher](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/TerminalLauncher/README.md)
