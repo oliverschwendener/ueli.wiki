@@ -14,11 +14,9 @@ Download and install the app from [here](https://github.com/oliverschwendener/ue
 
 ![image](https://github.com/user-attachments/assets/c73ddf79-35cf-4098-8beb-19cad89b27e6)
 
-
 ## Linux
 
 Download and install the app from [here](https://github.com/oliverschwendener/ueli/releases/latest).
-
 
 # First steps
 
