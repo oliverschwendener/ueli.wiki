@@ -8,6 +8,7 @@
 - [DeepL Translator](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/DeeplTranslator/README.md)
 - [File Search](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/FileSearch/README.md)
 - [JetBrains Toolbox](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/JetBrainsToolbox/README.md)
+- [Simple File Search](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/SimpleFileSearch/README.md)
 - [System Commands](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/SystemCommands/README.md)
 - [System Settings](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/SystemSettings/README.md)
 - [Terminal Launcher](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/TerminalLauncher/README.md)
