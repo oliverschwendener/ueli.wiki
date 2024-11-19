@@ -5,6 +5,7 @@
 - [Calculator](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/Calculator/README.md)
 - [Color Converter](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/ColorConverter/README.md)
 - [Currency Conversion](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/CurrencyConversion/README.md)
+- [Custom Web Search](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/CustomWebSearch/README.md)
 - [DeepL Translator](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/DeeplTranslator/README.md)
 - [File Search](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/FileSearch/README.md)
 - [JetBrains Toolbox](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/JetBrainsToolbox/README.md)
