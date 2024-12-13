@@ -29,4 +29,4 @@ Here you might find some logs that help find the issue.
 
 ## Linux
 
-Global hotkeys may not work under Wayland sessions. As a workaround, bind a custom shortcut in your system settings to your preferred hotkey to launch another instance of ueli to toggle the main window.
+Global hotkeys may not work under Wayland sessions. As a workaround, bind a custom shortcut in your system settings to call `ueli` to show and focus the main window, or `ueli --toggle` to toggle the main window.
