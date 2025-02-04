@@ -14,6 +14,7 @@
 - [System Settings](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/SystemSettings/README.md)
 - [Terminal Launcher](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/TerminalLauncher/README.md)
 - [Ueli Commands](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/UeliCommands/README.md)
+- [UUID / GUID Generator](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/UuidGenerator/README.md)
 - [Visual Studio Code](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/VSCode/README.md)
 - [Web Search](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/WebSearch/README.md)
 - [Windows Control Panel](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/WindowsControlPanel/README.md)
