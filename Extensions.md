@@ -9,6 +9,7 @@
 - [DeepL Translator](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/DeeplTranslator/README.md)
 - [File Search](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/FileSearch/README.md)
 - [JetBrains Toolbox](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/JetBrainsToolbox/README.md)
+- [Password Generator](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/PasswordGenerator/README.md)
 - [Simple File Search](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/SimpleFileSearch/README.md)
 - [System Commands](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/SystemCommands/README.md)
 - [System Settings](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/SystemSettings/README.md)
@@ -18,4 +19,3 @@
 - [Visual Studio Code](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/VSCode/README.md)
 - [Web Search](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/WebSearch/README.md)
 - [Windows Control Panel](https://github.com/oliverschwendener/ueli/blob/main/docs/Extensions/WindowsControlPanel/README.md)
-- Workflow: TBD
